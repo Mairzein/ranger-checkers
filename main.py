@@ -72,7 +72,7 @@ def ev(bm,bk,wm,wk,sd,mob):
   s+=(bm&RK[r]).bit_count()*(100+6*r)-(wm&RK[r]).bit_count()*(100+6*(7-r))
  s+=(bm&255).bit_count()*4-(wm>>56).bit_count()*4
  return (s if sd==0 else -s)+2*mob
-N=0;LIM=18000;BM=None;T={}
+N=0;LIM=12000;BM=None;T={}
 def sr(bm,bk,wm,wk,sd,d,a,b,ply):
  global N,BM;N+=1
  if N>LIM:raise TimeoutError
